@@ -5,7 +5,7 @@ Personal portfolio **and** printable CV for **Martins Chimezie Obasi**, Frontend
 
 ## Live links
 
-- **Portfolio:** deployed on Vercel from this repository (see the production URL on the Vercel project / repo About section)
+- **Portfolio (live):** https://radius-web-tech.vercel.app — deployed on Vercel (project: `radius-web-tech`)
 - **CV / Résumé page:** `/cv.html` — open in a browser and Print → Save as PDF
 - **Flagship project — RADIUS AI Assignment Assistant:** https://radius-assignment-assistant.vercel.app
   · https://github.com/Martins2555/RADIUS-Assignment-Assistant
