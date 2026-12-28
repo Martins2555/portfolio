@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Martins Chimezie Obasi — Frontend Developer | RADIUS Web Tech</title>
-<meta name="description" content="Portfolio of Martins Chimezie Obasi (RADIUS Web Tech) — Front-end web developer who builds and ships AI-powered apps with React, Supabase, Vercel and the Gemini API. Creator of RADIUS AI Assistant. Mechanical Engineering student at the University of Abuja, Nigeria.">
+<meta name="description" content="Portfolio of Martins Chimezie Obasi (RADIUS Web Tech) — Front-end web developer who builds and ships AI-powered apps with React, Supabase, Vercel and AI APIs. Creator of RADIUS AI Assistant. Mechanical Engineering student at the University of Abuja, Nigeria.">
 <meta name="author" content="Martins Chimezie Obasi">
 <meta property="og:title" content="Martins Chimezie Obasi — Frontend Developer | RADIUS Web Tech">
 <meta property="og:description" content="I build fast, beautiful, responsive web experiences — including RADIUS, an AI-powered student assistant used for maths, physics & engineering help.">
@@ -132,8 +132,11 @@ header.scrolled{border-bottom-color:var(--line);background:rgba(5,7,13,.88)}
 .float-card span{font-size:.74rem;color:var(--muted)}
 .float-card .ic{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;flex:none}
 .float-card .ic svg{width:19px;height:19px}
-.fc1{left:-26px;bottom:64px}
-.fc2{right:-14px;top:26px;animation-delay:-2.6s}
+.fc1{left:-30px;bottom:-44px}
+.fc2{right:-26px;top:-38px;animation-delay:-2.6s}
+.float-card{max-width:300px}
+.name-brand{font-weight:800;white-space:nowrap}
+.hero h1 .name-brand{font-size:.6em}
 @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-11px)}}
 
 /* marquee */
@@ -309,8 +312,11 @@ footer{border-top:1px solid var(--line);padding:42px 0 34px;background:rgba(255,
   .hero-grid,.about-grid,.featured,.resume-grid,.contact-grid{grid-template-columns:1fr}
   .skills-grid,.projects-grid{grid-template-columns:repeat(2,1fr)}
   .mini-feats,.avail{grid-template-columns:repeat(2,1fr)}
-  .fc1{left:-6px}.fc2{right:-4px}
-  .hero-visual{max-width:520px;margin:0 auto;width:100%}
+  .hero-visual{max-width:520px;margin:0 auto;width:100%;display:flex;flex-direction:column}
+  .float-card{position:relative;left:auto;right:auto;top:auto;bottom:auto;width:fit-content;max-width:100%;align-self:flex-start;margin:0 0 14px}
+  .float-card.fc2{align-self:flex-end}
+  .float-card.fc1{margin:14px 0 0}
+  .profile-card{width:100%}
 }
 @media(max-width:760px){
   section{padding:76px 0}
@@ -374,9 +380,9 @@ footer{border-top:1px solid var(--line);padding:42px 0 34px;background:rgba(255,
   <div class="wrap hero-grid">
     <div>
       <span class="badge"><span class="dot"></span> OPEN TO OPPORTUNITIES · FRONTEND ROLES &amp; FREELANCE</span>
-      <h1><span class="name-line">Hi, I’m</span>Martins Chimezie <span class="grad-text">Obasi</span></h1>
+      <h1><span class="name-line">Hi, I’m</span>Martins Chimezie <span class="grad-text">Obasi</span> <span class="name-brand">(RADIUS)</span></h1>
       <p class="role-line">I build <span class="typed" id="typed">web experiences</span><span class="caret" aria-hidden="true"></span></p>
-      <p class="lead">Frontend Developer &amp; founder of <strong>RADIUS Web Tech</strong>, based in Nigeria. I turn ideas into fast, responsive, interactive products — a front-end web developer who builds and ships AI-powered apps with <strong>React, Supabase, Vercel and the Gemini API</strong>, including <strong>RADIUS AI</strong>, an AI study assistant I designed and built. I’m also studying <strong>Mechanical Engineering at the University of Abuja</strong>.</p>
+      <p class="lead">Frontend Developer &amp; founder of <strong>RADIUS Web Tech</strong>, based in Nigeria. I turn ideas into fast, responsive, interactive products — a front-end web developer who builds and ships AI-powered apps with <strong>React, Supabase, Vercel and AI APIs</strong>, including <strong>RADIUS AI</strong>, an AI study assistant I designed and built. I’m also studying <strong>Mechanical Engineering at the University of Abuja</strong>.</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="#projects">View My Work
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
@@ -409,13 +415,13 @@ footer{border-top:1px solid var(--line);padding:42px 0 34px;background:rgba(255,
         <div class="profile-top">
           <img class="avatar" src="assets/martins-profile.jpg" width="184" height="184" alt="Martins Chimezie Obasi profile picture" loading="eager">
           <div>
-            <h3>Martins Chimezie Obasi</h3>
+            <h3>Martins Chimezie Obasi <span class="name-brand">(RADIUS)</span></h3>
             <p class="title">Frontend Developer · RADIUS Web Tech</p>
             <p class="loc">Nigeria 🇳🇬 · University of Abuja</p>
           </div>
         </div>
         <div class="chips">
-          <span class="chip hot">Front-end web development</span><span class="chip hot">AI integration</span><span class="chip">React &amp; Vite</span><span class="chip">Supabase</span><span class="chip">Vercel</span><span class="chip">Gemini API</span>
+          <span class="chip hot">Front-end web development</span><span class="chip hot">AI integration</span><span class="chip">React &amp; Vite</span><span class="chip">Supabase</span><span class="chip">Vercel</span><span class="chip">AI APIs</span>
         </div>
         <div class="profile-meta">
           <div><span>Education</span><b>Mechanical Engineering (in progress)</b></div>
@@ -434,7 +440,7 @@ footer{border-top:1px solid var(--line);padding:42px 0 34px;background:rgba(255,
 
 <div class="marquee" aria-hidden="true">
   <div class="marquee-track" id="marqueeTrack">
-    <span>Front-End Web Development</span><span>AI Integration into Web Apps</span><span>Vibecoding</span><span>React</span><span>Vite</span><span>Vercel Deployment</span><span>Serverless Functions</span><span>Supabase</span><span>Gemini API</span><span>Login Security</span><span>Per-User Rate Limiting</span><span>Responsive Layouts</span><span>Light &amp; Dark Themes</span><span>Animations</span><span>GitHub</span>
+    <span>Front-End Web Development</span><span>AI Integration into Web Apps</span><span>Vibecoding</span><span>React</span><span>Vite</span><span>Vercel Deployment</span><span>Serverless Functions</span><span>Supabase</span><span>AI APIs &amp; Models</span><span>Login Security</span><span>Per-User Rate Limiting</span><span>Responsive Layouts</span><span>Light &amp; Dark Themes</span><span>Animations</span><span>GitHub</span>
   </div>
 </div>
 
@@ -492,16 +498,16 @@ footer{border-top:1px solid var(--line);padding:42px 0 34px;background:rgba(255,
       <article class="card skill-card reveal">
         <h3><span class="ic" style="background:rgba(34,211,238,.13);color:#67e8f9"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span>Core skills</h3>
         <p>The skills at the centre of my work as a front-end web developer.</p>
-        <ul class="skill-list"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Front-end web development</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>AI integration into web apps</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Vibecoding (building with AI assistance)</span></li></ul>
+        <ul class="skill-list"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Front-end web development</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>AI integration into web apps</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Vibecoding</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>HTML</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>CSS</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>JavaScript</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Community management</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Content writing</span></li></ul>
       </article>
       <article class="card skill-card reveal d1">
         <h3><span class="ic" style="background:rgba(139,92,246,.15);color:#c4b5fd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></span>Tools &amp; features from my RADIUS project</h3>
         <p>The tools and features behind RADIUS AI, my flagship live project.</p>
-        <ul class="skill-list"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>React and Vite</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Vercel deployment and serverless functions</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Supabase (authentication, database, storage)</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Gemini API, including fallback when a model is overloaded</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Login security and per-user rate limiting</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Responsive layouts, light and dark themes, and animations</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>GitHub for code hosting</span></li></ul>
+        <ul class="skill-list"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>React and Vite</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Vercel deployment and serverless functions</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Supabase (authentication, database, storage)</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>AI APIs and models, including fallback when a model is overloaded</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Login security and per-user rate limiting</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Responsive layouts, light and dark themes, and animations</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>GitHub for code hosting</span></li></ul>
       </article>
       <article class="card skill-card reveal d2">
         <h3><span class="ic" style="background:rgba(52,211,153,.13);color:#6ee7b7"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span>CV one-liner</h3>
-        <p class="one-liner">“Front-end web developer who builds and ships AI-powered apps with React, Supabase, Vercel and the Gemini API.”</p>
+        <p class="one-liner">“Front-end web developer who builds and ships AI-powered apps with React, Supabase, Vercel and AI APIs.”</p>
         <p style="color:var(--muted);font-size:.93rem">That one line is my summary on my CV — and RADIUS AI below is the live proof behind it.</p>
       </article>
     </div>
@@ -538,7 +544,7 @@ footer{border-top:1px solid var(--line);padding:42px 0 34px;background:rgba(255,
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span><b>Flashcards with spaced repetition</b> (SM-2) and exports to PDF, Word, PowerPoint &amp; Markdown</span></li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span><b>Accounts &amp; data</b> — Google/email login, Postgres + Row Level Security via Supabase</span></li>
         </ul>
-        <div class="chips" style="margin:0 0 24px"><span class="chip hot">React</span><span class="chip hot">Vite</span><span class="chip">Supabase</span><span class="chip">Vercel Serverless</span><span class="chip">Gemini AI</span><span class="chip">KaTeX</span></div>
+        <div class="chips" style="margin:0 0 24px"><span class="chip hot">React</span><span class="chip hot">Vite</span><span class="chip">Supabase</span><span class="chip">Vercel Serverless</span><span class="chip">AI APIs</span><span class="chip">KaTeX</span></div>
         <div class="feat-actions">
           <a class="btn btn-primary" href="https://radius-assignment-assistant.vercel.app" target="_blank" rel="noopener">Open Live App
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
@@ -695,7 +701,7 @@ footer{border-top:1px solid var(--line);padding:42px 0 34px;background:rgba(255,
         <div class="tl-item">
           <span class="when">2026 — Present · Flagship Product</span>
           <h3>RADIUS AI Assignment Assistant — Creator</h3>
-          <p>Designed and built a live AI study app (React, Vite, Supabase, Vercel serverless, Gemini): 16 tools, photo solving, KaTeX maths, SM-2 flashcards, PDF/Word/PPT exports, auth with RLS and usage analytics.</p>
+          <p>Designed and built a live AI study app (React, Vite, Supabase, Vercel serverless, AI APIs): 16 tools, photo solving, KaTeX maths, SM-2 flashcards, PDF/Word/PPT exports, auth with RLS and usage analytics.</p>
         </div>
         <div class="tl-item">
           <span class="when">2026 · Live Web App</span>
